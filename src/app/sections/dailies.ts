@@ -27,6 +27,7 @@ import { dailies } from '../data/db';
             [revealDelay]="(i % 6) * 60"
           >
             {{ daily.name }} <span class="arrow">↗</span>
+            <span class="visually-hidden">(opens in a new tab)</span>
           </a>
         }
       </div>

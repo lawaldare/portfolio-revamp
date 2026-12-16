@@ -17,17 +17,22 @@ import {
           Dare <span class="grad-text">Lawal<span class="hero__dot">.</span></span>
         </h1>
         <p class="hero__type">
-          I am <span class="hero__typed">{{ typed() }}</span><span class="hero__caret" aria-hidden="true"></span>
+          I am <span class="hero__typed">{{ typed() }}</span
+          ><span class="hero__caret" aria-hidden="true"></span>
         </p>
         <p class="hero__blurb">
           Frontend Engineer at
-          <a href="https://www.ebi.ac.uk/" target="_blank" rel="noopener">EMBL-EBI</a> in Cambridge,
-          building scientific web applications with Angular — including tools for exploring protein
-          structures used by researchers worldwide.
+          <a href="https://www.ebi.ac.uk/" target="_blank" rel="noopener"
+            >EMBL-EBI <span class="visually-hidden">(opens in a new tab)</span></a
+          >
+          in Cambridge, building scientific web applications with Angular — including tools for
+          exploring protein structures used by researchers worldwide.
         </p>
         <div class="hero__cta">
           <a class="btn btn--solid" href="#work">View my work</a>
-          <a class="btn btn--ghost" href="resume.pdf" download="dare-lawal-resume">Download resume</a>
+          <a class="btn btn--ghost" href="resume.pdf" download="dare-lawal-resume"
+            >Download resume</a
+          >
         </div>
       </div>
       <a class="hero__scroll" href="#about" aria-label="Scroll to about">
@@ -62,7 +67,9 @@ import {
       margin-bottom: 22px;
     }
 
-    .hero__dot { color: var(--accent-2); }
+    .hero__dot {
+      color: var(--accent-2);
+    }
 
     .hero__type {
       font-family: var(--font-display);
@@ -73,7 +80,9 @@ import {
       min-height: 1.5em;
     }
 
-    .hero__typed { color: var(--text); }
+    .hero__typed {
+      color: var(--text);
+    }
 
     .hero__caret {
       display: inline-block;
@@ -86,7 +95,9 @@ import {
     }
 
     @keyframes blink {
-      50% { opacity: 0; }
+      50% {
+        opacity: 0;
+      }
     }
 
     .hero__blurb {
@@ -99,7 +110,9 @@ import {
         color: var(--accent-2);
         border-bottom: 1px dashed rgba(73, 204, 249, 0.5);
 
-        &:hover { border-bottom-style: solid; }
+        &:hover {
+          border-bottom-style: solid;
+        }
       }
     }
 
@@ -132,13 +145,25 @@ import {
     }
 
     @keyframes drop {
-      0% { transform: translateY(0); opacity: 1; }
-      70% { transform: translateY(14px); opacity: 0; }
-      100% { transform: translateY(0); opacity: 0; }
+      0% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      70% {
+        transform: translateY(14px);
+        opacity: 0;
+      }
+      100% {
+        transform: translateY(0);
+        opacity: 0;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .hero__caret, .hero__scroll span { animation: none; }
+      .hero__caret,
+      .hero__scroll span {
+        animation: none;
+      }
     }
   `,
   changeDetection: ChangeDetectionStrategy.OnPush,

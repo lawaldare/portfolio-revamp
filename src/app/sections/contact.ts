@@ -24,7 +24,7 @@ import { socials } from '../data/db';
             [href]="social.link"
             target="_blank"
             rel="noopener"
-            [attr.aria-label]="social.label"
+            [attr.aria-label]="social.label + ' (opens in a new tab)'"
             [title]="social.label"
           >
             <app-icon [name]="social.kind" [size]="22" />

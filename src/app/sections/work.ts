@@ -36,17 +36,33 @@ const STACK_COLORS: Record<string, string> = {
       <div class="grid">
         @for (p of filtered(); track p.name; let i = $index) {
           <article class="card" reveal [revealDelay]="(i % 3) * 90">
-            <a class="card__media" [href]="p.viewLink" target="_blank" rel="noopener" [attr.aria-label]="'Open ' + p.name">
+            <a
+              class="card__media"
+              [href]="p.viewLink"
+              target="_blank"
+              rel="noopener"
+              [attr.aria-label]="'Open ' + p.name + ' (opens in a new tab)'"
+            >
               <img [src]="p.imageURL" [alt]="p.name" loading="lazy" />
             </a>
             <div class="card__body">
               <div class="card__top">
                 <span class="card__stack" [style.color]="stackColor(p.stack)">{{ p.stack }}</span>
                 <span class="card__links">
-                  <a [href]="p.repoLink" target="_blank" rel="noopener" [attr.aria-label]="p.name + ' source code'">
+                  <a
+                    [href]="p.repoLink"
+                    target="_blank"
+                    rel="noopener"
+                    [attr.aria-label]="p.name + ' source code' + ' (opens in a new tab)'"
+                  >
                     <app-icon name="github" [size]="18" />
                   </a>
-                  <a [href]="p.viewLink" target="_blank" rel="noopener" [attr.aria-label]="p.name + ' live site'">
+                  <a
+                    [href]="p.viewLink"
+                    target="_blank"
+                    rel="noopener"
+                    [attr.aria-label]="p.name + ' live site' + ' (opens in a new tab)'"
+                  >
                     <app-icon name="external" [size]="18" />
                   </a>
                 </span>
@@ -72,7 +88,9 @@ const STACK_COLORS: Record<string, string> = {
       border-color: transparent;
       background: var(--grad);
 
-      .count { color: rgba(255, 255, 255, 0.8); }
+      .count {
+        color: rgba(255, 255, 255, 0.8);
+      }
     }
 
     .count {
@@ -93,15 +111,24 @@ const STACK_COLORS: Record<string, string> = {
       border-radius: var(--radius);
       background: var(--surface);
       overflow: hidden;
-      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
 
       &:hover {
         transform: translateY(-6px);
         border-color: rgba(123, 104, 238, 0.55);
-        box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(73, 204, 249, 0.12);
+        box-shadow:
+          0 18px 44px rgba(0, 0, 0, 0.45),
+          0 0 0 1px rgba(73, 204, 249, 0.12);
 
-        .card__media img { transform: scale(1.05); }
-        .card__title { color: var(--accent-2); }
+        .card__media img {
+          transform: scale(1.05);
+        }
+        .card__title {
+          color: var(--accent-2);
+        }
       }
     }
 
@@ -147,7 +174,9 @@ const STACK_COLORS: Record<string, string> = {
 
       a {
         color: var(--text-dim);
-        transition: color 0.2s ease, transform 0.2s ease;
+        transition:
+          color 0.2s ease,
+          transform 0.2s ease;
 
         &:hover {
           color: var(--text);

@@ -14,7 +14,8 @@ import { papers } from '../data/db';
       </div>
 
       <p class="lede" reveal>
-        Research papers I've contributed to through my work on scientific data platforms at EMBL-EBI.
+        Research papers I've contributed to through my work on scientific data platforms at
+        EMBL-EBI.
       </p>
 
       <ol class="papers">
@@ -27,6 +28,7 @@ import { papers } from '../data/db';
                 <span class="paper__venue">{{ paper.venue }}</span>
               </span>
               <app-icon class="paper__icon" name="external" [size]="20" />
+              <span class="visually-hidden">(opens in a new tab)</span>
             </a>
           </li>
         }
@@ -55,14 +57,19 @@ import { papers } from '../data/db';
       border: 1px solid var(--border);
       border-radius: var(--radius);
       background: var(--surface);
-      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        background 0.2s ease;
 
       &:hover {
         transform: translateX(6px);
         background: var(--surface-hover);
         border-color: rgba(73, 204, 249, 0.5);
 
-        .paper__icon { color: var(--accent-2); }
+        .paper__icon {
+          color: var(--accent-2);
+        }
       }
     }
 
