@@ -43,7 +43,7 @@ const STACK_COLORS: Record<string, string> = {
               rel="noopener"
               [attr.aria-label]="'Open ' + p.name + ' (opens in a new tab)'"
             >
-              <img [src]="p.imageURL" [alt]="p.name" loading="lazy" />
+              <img [src]="p.imageURL" [alt]="p.desc" loading="lazy" />
             </a>
             <div class="card__body">
               <div class="card__top">
