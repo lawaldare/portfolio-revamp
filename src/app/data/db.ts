@@ -70,10 +70,10 @@ export const projects: Project[] = [
   },
   {
     name: 'Infinite Scroll Gallery',
-    imageURL: 'images/olajumoke-gallery.png',
+    imageURL: 'images/omolola-gallery.png',
     stack: 'angular',
-    viewLink: 'https://olajumoke-gallery.vercel.app/',
-    repoLink: 'https://github.com/lawaldare/olajumoke-gallery',
+    viewLink: 'https://omolola-gallery.vercel.app/',
+    repoLink: 'https://github.com/lawaldare/omolola-gallery',
     desc: 'An infinite-scroll image gallery built with Angular 20 and signals.',
   },
   {
