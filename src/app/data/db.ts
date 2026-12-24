@@ -37,6 +37,14 @@ export interface Daily {
 
 export const projects: Project[] = [
   {
+    name: 'Youtube downloader',
+    imageURL: 'images/y-downloader.png',
+    stack: 'javascript',
+    viewLink: 'https://youtube-downloader-lovat-psi.vercel.app/',
+    repoLink: 'https://github.com/lawaldare/youtube-downloader',
+    desc: 'Paste a link, download as MP4 or MP3 in your chosen quality.',
+  },
+  {
     name: 'Accessibility Checker',
     imageURL: 'images/ac.png',
     stack: 'angular',
