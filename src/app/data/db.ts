@@ -37,6 +37,22 @@ export interface Daily {
 
 export const projects: Project[] = [
   {
+    name: 'Accessibility Checker',
+    imageURL: 'images/ac.png',
+    stack: 'angular',
+    viewLink: 'https://accessibility-checker-tau.vercel.app/',
+    repoLink: 'https://github.com/lawaldare/accessibility-checker',
+    desc: 'AI-powered web accessibility tool that audits any URL against 38 hand-written WCAG 2.2 checks, with score, evidence and fix guidance — including single-page applications.',
+  },
+  {
+    name: 'England Cities',
+    imageURL: 'images/ec.png',
+    stack: 'javascript',
+    viewLink: 'https://england-cities.vercel.app/',
+    repoLink: 'https://github.com/lawaldare/england-cities',
+    desc: 'Interactive 3D map of all 55 official cities in England, grouped by region. Drag, zoom and tap pins or city cards to explore, with live search and region filters.',
+  },
+  {
     name: 'Molecular Structure Viewer',
     imageURL: 'images/msv.png',
     stack: 'angular',
